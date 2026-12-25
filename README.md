@@ -33,24 +33,27 @@ Execute the following command in Terminal:
 Make sure both input text files are present in the same project folder.
 
 8. Sample Input :-
+
 (file1.txt):
 Hello
 Welcome
 Good Morning
+
+
 (file2.txt):
 Hello
 Welcome
 Good Morning!
 Good Bye!
 
-9. Sample Output :-
+10. Sample Output :-
 Difference at line 3:
 File 1: Good Morning
 File 2: Good Morning!
 File 2 has extra line 4: Good Bye!
 File comparison completed.
 
-10. Functions Used :-
+11. Functions Used :-
 * fopen() – Used to open both text files in read mode.  
 * fgets() – Used to read one line at a time from the files.  
 * strcmp() – Used to compare two strings and identify differences.  
