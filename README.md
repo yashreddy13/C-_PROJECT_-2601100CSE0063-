@@ -20,12 +20,14 @@ The program compares corresponding lines using strcmp(). If any differences are 
 * README.md – Project description and instructions.  
 5. How to Compile :-
 Open the Terminal and navigate to the project folder.
+
 Enter the following command:
 gcc pra.c
 
 This command compiles the C program and creates an executable file named a.out.
 
 6. How to Run :-
+
 Execute the following command in Terminal:
 ./a.out
 
@@ -35,25 +37,39 @@ Make sure both input text files are present in the same project folder.
 8. Sample Input :-
 
 (file1.txt):
+
 Hello
+
 Welcome
+
 Good Morning
 
 
+
 (file2.txt):
+
 Hello
+
 Welcome
+
 Good Morning!
+
 Good Bye!
 
 10. Sample Output :-
+
 Difference at line 3:
+
 File 1: Good Morning
+
 File 2: Good Morning!
+
 File 2 has extra line 4: Good Bye!
+
 File comparison completed.
 
 11. Functions Used :-
+
 * fopen() – Used to open both text files in read mode.  
 * fgets() – Used to read one line at a time from the files.  
 * strcmp() – Used to compare two strings and identify differences.  
