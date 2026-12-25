@@ -2,7 +2,7 @@ TWO-FILE LINE COMPARATOR
 
 1. Project Description :-
 The Two-File Line Comparator is a C program used to compare two text files line by line. It opens both files simultaneously and reads their contents using fgets().
-The program compares corresponding lines using strcmp(). If any differences are found, it displays the line number along with the contents of both files. It also identifies and displays extra trailing lines present in either file.
+The program compares corresponding lines using strcmp(). If any differences are found, it displays the line number along with the contents of both files. It also identifies and displays extra lines present in any of the file.
 
 2. Objectives :-
 * To open two text files simultaneously.  
